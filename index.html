@@ -158,7 +158,7 @@ mark.sky{background:var(--sky)} mark.lav{background:var(--lav)}
 .occ .pl{width:30px;height:30px;border-radius:50%;background:var(--y);display:grid;place-items:center}
 .chips{display:flex;gap:5px;flex-wrap:wrap}
 .chips span{font:500 var(--t1)/1 var(--f);background:#fff;border-radius:99px;padding:6px 9px}
-.mini-house{margin-top:10px;height:110px;border-radius:18px;background:linear-gradient(160deg,#E9B9A5,#C98670);position:relative;overflow:hidden}
+.mini-house{margin-top:10px;height:110px;border-radius:18px;background:#D99F88;position:relative;overflow:hidden}
 .mini-house::before{content:"";position:absolute;inset:14px 18px 0 18px;background:repeating-linear-gradient(90deg,transparent 0 16px,rgba(255,255,255,.25) 16px 18px),repeating-linear-gradient(0deg,#D99C86 0 22px,#B5705C 22px 25px);border-radius:8px 8px 0 0}
 .mini-house .tag{position:absolute;right:8px;top:8px;font-size:var(--t1);padding:5px 8px}
 .ph2 .sc{background:var(--sky2)}
@@ -220,7 +220,8 @@ mark.sky{background:var(--sky)} mark.lav{background:var(--lav)}
 .rg2 b{font:400 var(--t3)/1.1 var(--f);letter-spacing:-.02em;display:block}
 .rg2 small{font:400 var(--t1)/1 var(--f);color:var(--mute)}
 .rg2 .n{font:500 var(--t1)/1 var(--f);color:var(--mute);margin-bottom:2px}
-.rg2:hover b{text-decoration:underline;text-underline-offset:3px}
+.rg2{transition:translate .25s}
+.rg2:hover{translate:0 -3px}
 
 /* ---------- formula stepper ---------- */
 .fbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:20px 0 6px}
@@ -291,6 +292,7 @@ mark.sky{background:var(--sky)} mark.lav{background:var(--lav)}
 .seg{display:inline-flex;background:var(--card);border-radius:99px;padding:5px;gap:4px;margin:22px 0 4px;max-width:100%;flex-wrap:wrap}
 .seg button{padding:11px 15px;border-radius:99px;font:500 var(--t1)/1 var(--f);white-space:nowrap;transition:background .25s}
 .seg button.on{background:var(--ink);color:#fff}
+.seg button:not(.on):hover{background:var(--card2)}
 .scale{position:relative;padding:66px 0 26px;margin-top:10px}
 .groups{display:flex;flex-wrap:wrap;gap:18px 8px;justify-content:center}
 .gw{display:flex;flex-direction:column;align-items:center}
@@ -322,8 +324,8 @@ mark.sky{background:var(--sky)} mark.lav{background:var(--lav)}
 .pc b{font:500 var(--t2)/1.1 var(--f)}
 .pc small{font:400 var(--t1)/1.2 var(--f);opacity:.9;display:flex;align-items:center;gap:4px;margin-top:3px}
 .pc .tag{position:absolute;right:10px;top:10px;color:var(--ink);font-size:var(--t1);padding:5px 8px}
-.pc1{background:linear-gradient(170deg,#E6B4A2 0%,#C27B66 100%);rotate:-7deg;left:calc(50% - 150px)}
-.pc2{background:linear-gradient(170deg,#7FA88B 0%,#3F6B53 100%);rotate:5deg;left:calc(50% - 10px);top:18px}
+.pc1{background:#D49884;rotate:-7deg;left:calc(50% - 150px)}
+.pc2{background:#5F8A6F;rotate:5deg;left:calc(50% - 10px);top:18px}
 .mchart{display:flex;gap:5px;align-items:flex-end;height:120px;background:var(--sky);border-radius:22px;padding:16px 16px 14px;width:200px;position:relative}
 .mchart i{flex:1;border-radius:9px;background:var(--y);height:var(--h);transform-origin:bottom}
 .mchart i:nth-child(odd){background:#F4F5B5}
@@ -417,6 +419,7 @@ mark.sky{background:var(--sky)} mark.lav{background:var(--lav)}
 .fchips{display:flex;gap:7px;margin-bottom:14px;overflow:hidden}
 .fchips button{display:inline-flex;align-items:center;gap:6px;padding:11px 14px;border-radius:99px;background:#fff;font:500 var(--t1)/1 var(--f);white-space:nowrap;transition:background .3s}
 .fchips button.on{background:var(--ink);color:#fff}
+.fchips button:not(.on):hover{background:var(--card)}
 .fchips .fi{width:42px;height:42px;padding:0;justify-content:center;position:relative}
 .fchips .fi i{position:absolute;right:-3px;top:-3px;width:19px;height:19px;border-radius:50%;background:var(--red);color:#fff;font:600 var(--t1)/19px var(--f);text-align:center;font-style:normal}
 .tcard{background:var(--sky);border-radius:28px;padding:16px;flex:1;display:flex;flex-direction:column}
